@@ -34,8 +34,8 @@
     text-shadow: 1px 1px greenyellow ;
   }
   #toggleImage{
-    width:60%;
-    height:60%;
+    width:50%;
+    height:40%;
   }
   footer{
     margin-top: 270px;
@@ -77,7 +77,8 @@
         opacity: 1;
     }
     100% {
-        top: -333px; /* final resting position */
+        top: -250px; /* final resting position */
     }
 }
+
 
